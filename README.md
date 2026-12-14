@@ -37,6 +37,8 @@ The current source build targets **Minecraft 1.21.1** and **Java 21**. Install t
 | Forge | Forge 52.x for Minecraft 1.21.1 |
 | NeoForge | NeoForge 21.1.x for Minecraft 1.21.1 |
 
+For the intended starting experience, select the **Raft Survival** world preset when creating a new world.
+
 Do not install more than one RaftCraft loader variant in the same game instance. Download the matching release from [GitHub Releases](https://github.com/trnguyen199/RaftCraft/releases) or CurseForge once the project page is available.
 
 ## Build from source
