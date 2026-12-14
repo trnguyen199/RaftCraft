@@ -1,0 +1,15 @@
+{
+    "ingredients":  [
+                        {
+                            "item":  "raftcraft:raft_plank"
+                        },
+                        {
+                            "item":  "raftcraft:palm_leaf"
+                        }
+                    ],
+    "result":  {
+                   "item":  "raftcraft:survival_guide",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

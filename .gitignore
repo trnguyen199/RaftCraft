@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+out/
+**/bin/
+
+# Local game runs and logs
+run/
+runs/
+**/run/
+**/runs/
+*.log

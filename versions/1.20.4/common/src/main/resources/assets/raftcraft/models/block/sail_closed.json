@@ -1,0 +1,74 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#mast"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#mast"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#mast"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#mast"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#mast"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#mast"
+                                                }
+                                   },
+                         "from":  [
+                                      7,
+                                      0,
+                                      7
+                                  ],
+                         "to":  [
+                                    9,
+                                    16,
+                                    9
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#cloth"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#cloth"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#cloth"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#cloth"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#cloth"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#cloth"
+                                                }
+                                   },
+                         "from":  [
+                                      2,
+                                      12,
+                                      6
+                                  ],
+                         "to":  [
+                                    14,
+                                    15,
+                                    8
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "cloth":  "raftcraft:block/sail_cloth",
+                     "particle":  "raftcraft:block/sail_mast",
+                     "mast":  "raftcraft:block/sail_mast"
+                 }
+}

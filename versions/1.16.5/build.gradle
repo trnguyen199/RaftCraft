@@ -1,0 +1,44 @@
+plugins {
+    id 'java'
+}
+
+subprojects {
+    apply plugin: 'java'
+
+    group = project.maven_group
+    version = project.mod_version
+
+    java {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+        toolchain.languageVersion = JavaLanguageVersion.of(Integer.parseInt(project.java_version))
+        withSourcesJar()
+    }
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.minecraftforge.net/' }
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+}
+
+tasks.register('collectReleases') {
+    group = 'build'
+    description = 'Builds Forge 1.16.5 jar and copies it to releases/ and version1/.'
+    dependsOn ':forge:reobfJar'
+
+    doLast {
+        def targets = [rootProject.file('../../releases'), rootProject.file('../../version1')]
+        targets.each { dir ->
+            dir.mkdirs()
+            copy {
+                from project(':forge').tasks.named('jar').get().archiveFile
+                into dir
+                rename { "${project.mod_id}-forge-${project.minecraft_version}-${project.mod_version}.jar" }
+            }
+        }
+    }
+}

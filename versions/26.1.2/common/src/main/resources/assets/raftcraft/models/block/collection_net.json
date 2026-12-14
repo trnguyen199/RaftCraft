@@ -1,0 +1,170 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#net"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#net"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      6,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    8,
+                                    16
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#plank"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#plank"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      4,
+                                      0
+                                  ],
+                         "to":  [
+                                    2,
+                                    13,
+                                    2
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#plank"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#plank"
+                                                }
+                                   },
+                         "from":  [
+                                      14,
+                                      4,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    13,
+                                    2
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#plank"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#plank"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      4,
+                                      14
+                                  ],
+                         "to":  [
+                                    2,
+                                    13,
+                                    16
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#plank"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#plank"
+                                                }
+                                   },
+                         "from":  [
+                                      14,
+                                      4,
+                                      14
+                                  ],
+                         "to":  [
+                                    16,
+                                    13,
+                                    16
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "plank":  "raftcraft:block/raft_plank",
+                     "net":  "raftcraft:block/collection_net",
+                     "particle":  "raftcraft:block/collection_net"
+                 }
+}

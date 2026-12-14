@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an idea or improvement for RaftCraft.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem?
+      description: Describe the gameplay limitation or problem this would solve.
+      placeholder: I'm often frustrated when...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Describe the feature you'd like
+      description: Explain the feature and how you imagine it working in game.
+      placeholder: I would like RaftCraft to...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any alternative solutions or features you've considered.
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add screenshots, mockups, or other relevant details.
+    validations:
+      required: false

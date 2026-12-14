@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "raftcraft:reinforced_raft_plank",
+                   "raftcraft:water_purifier",
+                   "raftcraft:grill",
+                   "raftcraft:anchor"
+               ]
+}

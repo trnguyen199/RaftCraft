@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/coconut"
+                 },
+    "parent":  "minecraft:item/generated"
+}

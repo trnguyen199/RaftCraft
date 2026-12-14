@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/plastic_scrap"
+                 },
+    "parent":  "minecraft:item/generated"
+}

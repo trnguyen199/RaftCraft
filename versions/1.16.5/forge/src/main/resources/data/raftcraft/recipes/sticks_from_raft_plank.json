@@ -1,0 +1,16 @@
+{
+    "key":  {
+                "P":  {
+                          "item":  "raftcraft:raft_plank"
+                      }
+            },
+    "pattern":  [
+                    "P",
+                    "P"
+                ],
+    "result":  {
+                   "item":  "minecraft:stick",
+                   "count":  4
+               },
+    "type":  "minecraft:crafting_shaped"
+}

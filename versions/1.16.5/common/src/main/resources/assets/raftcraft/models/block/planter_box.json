@@ -1,0 +1,42 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#side"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#soil"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#side"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#side"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#side"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#side"
+                                                }
+                                   },
+                         "from":  [
+                                      1,
+                                      0,
+                                      1
+                                  ],
+                         "to":  [
+                                    15,
+                                    10,
+                                    15
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "soil":  "raftcraft:block/planter_box_soil",
+                     "side":  "raftcraft:block/planter_box_side",
+                     "particle":  "raftcraft:block/planter_box_side"
+                 }
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "cross":  "raftcraft:block/palm_sapling"
+                 },
+    "parent":  "minecraft:block/cross"
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/vine_rope"
+                 },
+    "parent":  "minecraft:item/generated"
+}

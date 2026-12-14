@@ -1,0 +1,15 @@
+{
+    "ingredients":  [
+                        {
+                            "item":  "raftcraft:palm_leaf"
+                        },
+                        {
+                            "item":  "raftcraft:palm_leaf"
+                        }
+                    ],
+    "result":  {
+                   "item":  "raftcraft:vine_rope",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,72 @@
+plugins {
+    id 'net.minecraftforge.gradle'
+}
+
+base {
+    archivesName = "${mod_id}-forge-${minecraft_version}"
+}
+
+sourceSets.each {
+    def dir = layout.buildDirectory.dir("sourcesSets/$it.name")
+    it.output.resourcesDir = dir
+    it.java.destinationDirectory = dir
+}
+
+def showcaseTestDir = rootProject.file("../../test/${minecraft_version}-forge").absolutePath
+
+minecraft {
+    mappings channel: 'official', version: project.minecraft_version
+    reobf = false
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'info'
+        }
+        client {
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+        showcaseClient {
+            parent runs.client
+            jvmArgs '-Draftcraft.showcase=true', '-Draftcraft.loader=forge', "-Draftcraft.testDir=${showcaseTestDir}"
+            args '--width', '1280', '--height', '720'
+        }
+        server {
+            args '--nogui'
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${project.forge_version}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    // Forge 1.21.1 EventBus & ForgeGradle work smoothly with standard Java 21
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    inputs.property "version", project.mod_version
+    filesMatching("META-INF/mods.toml") {
+        expand(
+                "version": project.mod_version,
+                "minecraft_version": project.minecraft_version,
+                "mod_id": project.mod_id,
+                "mod_name": project.mod_name,
+                "mod_description": project.mod_description,
+                "mod_author": project.mod_author,
+                "mod_license": project.mod_license
+        )
+    }
+}

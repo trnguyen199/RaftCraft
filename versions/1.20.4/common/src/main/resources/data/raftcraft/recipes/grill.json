@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "N":  {
+                          "item":  "raftcraft:iron_nail"
+                      },
+                "P":  {
+                          "item":  "raftcraft:raft_plank"
+                      }
+            },
+    "pattern":  [
+                    "NNN",
+                    "P P",
+                    "P P"
+                ],
+    "result":  {
+                   "item":  "raftcraft:grill",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

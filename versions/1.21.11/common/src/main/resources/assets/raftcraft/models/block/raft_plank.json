@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "raftcraft:block/raft_plank"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

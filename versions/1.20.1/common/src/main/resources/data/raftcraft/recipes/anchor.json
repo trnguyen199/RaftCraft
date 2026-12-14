@@ -1,0 +1,23 @@
+{
+    "key":  {
+                "R":  {
+                          "item":  "raftcraft:vine_rope"
+                      },
+                "I":  {
+                          "item":  "minecraft:iron_ingot"
+                      },
+                "N":  {
+                          "item":  "raftcraft:iron_nail"
+                      }
+            },
+    "pattern":  [
+                    " R ",
+                    "NIN",
+                    "III"
+                ],
+    "result":  {
+                   "item":  "raftcraft:anchor",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

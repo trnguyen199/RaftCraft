@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "license": "${mod_license}",
+  "icon": "assets/raftcraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.raftcraft.RaftCraftFabric"
+    ],
+    "client": [
+      "com.raftcraft.client.RaftCraftFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": ">=1.21.9 <=1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

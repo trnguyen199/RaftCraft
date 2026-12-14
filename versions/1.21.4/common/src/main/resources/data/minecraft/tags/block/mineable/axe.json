@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "raftcraft:raft_plank",
+                   "raftcraft:collection_net",
+                   "raftcraft:planter_box",
+                   "raftcraft:sail",
+                   "raftcraft:palm_log"
+               ]
+}

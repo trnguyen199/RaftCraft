@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                              "model":  "raftcraft:block/reinforced_raft_plank"
+                          }
+                 }
+}

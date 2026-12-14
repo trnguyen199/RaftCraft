@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/sea_water_bottle"
+                 },
+    "parent":  "minecraft:item/generated"
+}

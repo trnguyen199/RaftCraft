@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "front":  "raftcraft:block/water_purifier_front_lit",
+                     "top":  "raftcraft:block/water_purifier_top",
+                     "side":  "raftcraft:block/water_purifier_side"
+                 },
+    "parent":  "minecraft:block/orientable"
+}

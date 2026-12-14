@@ -1,0 +1,52 @@
+plugins {
+    id 'net.neoforged.moddev'
+}
+
+base {
+    archivesName = "${mod_id}-neoforge-${minecraft_version}"
+}
+
+def showcaseTestDir = rootProject.file("../../test/${minecraft_version}-neoforge").absolutePath
+
+neoForge {
+    version = project.neoforge_version
+
+    runs {
+        client {
+            client()
+            gameDirectory = file('run')
+        }
+        showcaseClient {
+            client()
+            gameDirectory = file('run')
+            jvmArguments.addAll('-Draftcraft.showcase=true', '-Draftcraft.loader=neoforge', "-Draftcraft.testDir=${showcaseTestDir}")
+            programArguments.addAll('--width', '1280', '--height', '720')
+        }
+        server {
+            server()
+            gameDirectory = file('run')
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.mod_version
+    filesMatching("META-INF/neoforge.mods.toml") {
+        expand(
+                "version": project.mod_version,
+                "minecraft_version": project.minecraft_version,
+                "mod_id": project.mod_id,
+                "mod_name": project.mod_name,
+                "mod_description": project.mod_description,
+                "mod_author": project.mod_author,
+                "mod_license": project.mod_license
+        )
+    }
+}

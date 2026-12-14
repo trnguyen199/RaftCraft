@@ -1,0 +1,34 @@
+{
+    "variants":  {
+                     "anchored=false,facing=west":  {
+                                                        "model":  "raftcraft:block/anchor",
+                                                        "y":  270
+                                                    },
+                     "anchored=true,facing=north":  {
+                                                        "model":  "raftcraft:block/anchor_dropped"
+                                                    },
+                     "anchored=true,facing=west":  {
+                                                       "model":  "raftcraft:block/anchor_dropped",
+                                                       "y":  270
+                                                   },
+                     "anchored=true,facing=south":  {
+                                                        "model":  "raftcraft:block/anchor_dropped",
+                                                        "y":  180
+                                                    },
+                     "anchored=false,facing=south":  {
+                                                         "model":  "raftcraft:block/anchor",
+                                                         "y":  180
+                                                     },
+                     "anchored=false,facing=east":  {
+                                                        "model":  "raftcraft:block/anchor",
+                                                        "y":  90
+                                                    },
+                     "anchored=false,facing=north":  {
+                                                         "model":  "raftcraft:block/anchor"
+                                                     },
+                     "anchored=true,facing=east":  {
+                                                       "model":  "raftcraft:block/anchor_dropped",
+                                                       "y":  90
+                                                   }
+                 }
+}

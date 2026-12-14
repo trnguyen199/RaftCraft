@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "end":  "raftcraft:block/palm_log_top",
+                     "side":  "raftcraft:block/palm_log_side"
+                 },
+    "parent":  "minecraft:block/cube_column"
+}

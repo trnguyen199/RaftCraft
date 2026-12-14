@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/blueprint_fragment"
+                 },
+    "parent":  "minecraft:item/generated"
+}

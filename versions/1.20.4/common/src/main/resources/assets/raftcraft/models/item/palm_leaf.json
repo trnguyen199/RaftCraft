@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/palm_leaf"
+                 },
+    "parent":  "minecraft:item/generated"
+}

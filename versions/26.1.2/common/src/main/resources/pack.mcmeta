@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "RaftCraft Ocean Survival resources",
+    "pack_format": 84,
+    "min_format": 65,
+    "max_format": 99
+  }
+}

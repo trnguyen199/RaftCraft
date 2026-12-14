@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/iron_nail"
+                 },
+    "parent":  "minecraft:item/generated"
+}

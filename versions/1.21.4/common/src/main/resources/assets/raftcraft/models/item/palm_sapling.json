@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:block/palm_sapling"
+                 },
+    "parent":  "minecraft:item/generated"
+}

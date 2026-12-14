@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/survival_guide"
+                 },
+    "parent":  "minecraft:item/generated"
+}

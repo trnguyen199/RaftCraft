@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/shark_tooth"
+                 },
+    "parent":  "minecraft:item/generated"
+}

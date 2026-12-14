@@ -1,0 +1,12 @@
+{
+    "ingredients":  [
+                        {
+                            "item":  "raftcraft:palm_log"
+                        }
+                    ],
+    "result":  {
+                   "item":  "raftcraft:raft_plank",
+                   "count":  4
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

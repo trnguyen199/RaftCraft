@@ -1,0 +1,77 @@
+plugins {
+    id 'net.minecraftforge.gradle'
+}
+
+base {
+    archivesName = "${mod_id}-forge-${minecraft_version}"
+}
+
+minecraft {
+    mappings channel: 'official', version: project.minecraft_version
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+
+def showcaseTestDir = rootProject.file("../../test/${minecraft_version}-forge").absolutePath
+
+sourceSets {
+    main {
+        output.resourcesDir = layout.buildDirectory.dir("classes/java/main").get().asFile
+    }
+}
+
+tasks.named('jar') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:${project.minecraft_version}-${project.forge_version}") {
+        runs {
+            client {
+                workingDir = layout.projectDirectory.dir('run')
+            }
+            showcaseClient {
+                client = true
+                mainClass = 'net.minecraftforge.bootstrap.ForgeBootstrap'
+                workingDir = layout.projectDirectory.dir('run')
+                args '--gameDir', '.', '--launchTarget', 'forge_userdev_client', '--version', 'MOD_DEV', '--assetIndex', '{asset_index}', '--assetsDir', '{assets_root}', '--width', '1280', '--height', '720'
+                jvmArgs '-Djava.net.preferIPv6Addresses=system'
+                environment 'MCP_MAPPINGS', '{mcp_mappings}'
+                systemProperty 'forge.enableGameTest', 'true'
+                systemProperty 'raftcraft.showcase', 'true'
+                systemProperty 'raftcraft.loader', 'forge'
+                systemProperty 'raftcraft.testDir', showcaseTestDir
+                mods {
+                    "${mod_id}" {
+                        source sourceSets.main
+                    }
+                }
+            }
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    // Forge 1.21.1 EventBus & ForgeGradle work smoothly with standard Java 21
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    inputs.property "version", project.mod_version
+    filesMatching("META-INF/mods.toml") {
+        expand(
+                "version": project.mod_version,
+                "minecraft_version": project.minecraft_version,
+                "mod_id": project.mod_id,
+                "mod_name": project.mod_name,
+                "mod_description": project.mod_description,
+                "mod_author": project.mod_author,
+                "mod_license": project.mod_license
+        )
+    }
+}

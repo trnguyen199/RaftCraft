@@ -1,0 +1,26 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "minecraft:glass_bottle"
+                      },
+                "L":  {
+                          "item":  "raftcraft:plastic_scrap"
+                      },
+                "P":  {
+                          "item":  "raftcraft:raft_plank"
+                      },
+                "N":  {
+                          "item":  "raftcraft:iron_nail"
+                      }
+            },
+    "pattern":  [
+                    " G ",
+                    "LNL",
+                    "PPP"
+                ],
+    "result":  {
+                   "id":  "raftcraft:water_purifier",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

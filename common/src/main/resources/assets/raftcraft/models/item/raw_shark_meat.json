@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/raw_shark_meat"
+                 },
+    "parent":  "minecraft:item/generated"
+}

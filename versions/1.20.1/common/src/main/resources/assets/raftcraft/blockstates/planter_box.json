@@ -1,0 +1,16 @@
+{
+    "variants":  {
+                     "stage=0":  {
+                                     "model":  "raftcraft:block/planter_box"
+                                 },
+                     "stage=2":  {
+                                     "model":  "raftcraft:block/planter_box"
+                                 },
+                     "stage=3":  {
+                                     "model":  "raftcraft:block/planter_box"
+                                 },
+                     "stage=1":  {
+                                     "model":  "raftcraft:block/planter_box"
+                                 }
+                 }
+}

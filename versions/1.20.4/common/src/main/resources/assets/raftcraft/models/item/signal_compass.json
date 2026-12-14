@@ -1,0 +1,104 @@
+{
+    "parent":  "minecraft:item/generated",
+    "overrides":  [
+                      {
+                          "predicate":  {
+                                            "angle":  0
+                                        },
+                          "model":  "raftcraft:item/signal_compass_00"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.0625
+                                        },
+                          "model":  "raftcraft:item/signal_compass_01"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.125
+                                        },
+                          "model":  "raftcraft:item/signal_compass_02"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.1875
+                                        },
+                          "model":  "raftcraft:item/signal_compass_03"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.25
+                                        },
+                          "model":  "raftcraft:item/signal_compass_04"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.3125
+                                        },
+                          "model":  "raftcraft:item/signal_compass_05"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.375
+                                        },
+                          "model":  "raftcraft:item/signal_compass_06"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.4375
+                                        },
+                          "model":  "raftcraft:item/signal_compass_07"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.5
+                                        },
+                          "model":  "raftcraft:item/signal_compass_08"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.5625
+                                        },
+                          "model":  "raftcraft:item/signal_compass_09"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.625
+                                        },
+                          "model":  "raftcraft:item/signal_compass_10"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.6875
+                                        },
+                          "model":  "raftcraft:item/signal_compass_11"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.75
+                                        },
+                          "model":  "raftcraft:item/signal_compass_12"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.8125
+                                        },
+                          "model":  "raftcraft:item/signal_compass_13"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.875
+                                        },
+                          "model":  "raftcraft:item/signal_compass_14"
+                      },
+                      {
+                          "predicate":  {
+                                            "angle":  0.9375
+                                        },
+                          "model":  "raftcraft:item/signal_compass_15"
+                      }
+                  ],
+    "textures":  {
+                     "layer0":  "raftcraft:item/signal_compass_00"
+                 }
+}

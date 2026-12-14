@@ -1,0 +1,11 @@
+{
+    "ingredient":  {
+                       "item":  "raftcraft:raw_shark_meat"
+                   },
+    "result":  {
+                   "id":  "raftcraft:cooked_shark_meat"
+               },
+    "cookingtime":  200,
+    "experience":  0.35,
+    "type":  "minecraft:smelting"
+}

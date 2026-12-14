@@ -1,0 +1,74 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#plank"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#plank"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#plank"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#plank"
+                                                }
+                                   },
+                         "from":  [
+                                      2,
+                                      0,
+                                      2
+                                  ],
+                         "to":  [
+                                    14,
+                                    3,
+                                    14
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#metal"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#metal"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#metal"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#metal"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#metal"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#metal"
+                                                }
+                                   },
+                         "from":  [
+                                      7,
+                                      0,
+                                      7
+                                  ],
+                         "to":  [
+                                    9,
+                                    12,
+                                    9
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "metal":  "raftcraft:block/anchor",
+                     "plank":  "raftcraft:block/raft_plank",
+                     "particle":  "raftcraft:block/anchor"
+                 }
+}

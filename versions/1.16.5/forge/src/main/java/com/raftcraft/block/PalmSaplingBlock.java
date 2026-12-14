@@ -1,0 +1,77 @@
+package com.raftcraft.block;
+
+import com.raftcraft.registry.ModBlocks;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.server.ServerWorld;
+import java.util.Random;
+import net.minecraft.world.IBlockReader;
+import net.minecraft.world.IWorldReader;
+import net.minecraft.block.Block;
+import net.minecraft.block.Blocks;
+import net.minecraft.block.BlockState;
+import net.minecraft.util.math.shapes.ISelectionContext;
+import net.minecraft.util.math.shapes.VoxelShape;
+
+/**
+ * Tropical Palm Sapling that grows into a Palm Tree on sand or grass.
+ */
+public class PalmSaplingBlock extends Block {
+    private static final VoxelShape SHAPE = Block.box(4.0, 0.0, 4.0, 12.0, 12.0, 12.0);
+
+    public PalmSaplingBlock(Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState state, IBlockReader level, BlockPos pos, ISelectionContext context) {
+        return SHAPE;
+    }
+
+    @Override
+    public boolean canSurvive(BlockState state, IWorldReader level, BlockPos pos) {
+        BlockState below = level.getBlockState(pos.below());
+        return below.is(Blocks.SAND) || below.is(Blocks.RED_SAND) || below.is(Blocks.GRASS_BLOCK) || below.is(Blocks.DIRT);
+    }
+
+    @Override
+    public void randomTick(BlockState state, ServerWorld level, BlockPos pos, Random random) {
+        if (level.getMaxLocalRawBrightness(pos.above()) >= 9 && random.nextInt(7) == 0) {
+            growPalmTree(level, pos, random);
+        }
+    }
+
+    public static void growPalmTree(ServerWorld level, BlockPos base, Random random) {
+        int height = 4 + random.nextInt(2);
+        int leanX = random.nextBoolean() ? 1 : -1;
+        int leanZ = random.nextInt(3) - 1;
+
+        for (int i = 0; i < height; i++) {
+            int ox = (i >= height - 2) ? leanX : 0;
+            int oz = (i >= height - 1) ? leanZ : 0;
+            BlockPos logPos = base.offset(ox, i, oz);
+            if (level.isEmptyBlock(logPos) || i == 0) {
+                level.setBlock(logPos, ModBlocks.PALM_LOG.defaultBlockState(), 3);
+            }
+        }
+
+        BlockPos top = base.offset(leanX, height, leanZ);
+        setLeaf(level, top);
+        for (int dx = -2; dx <= 2; dx++) {
+            for (int dz = -2; dz <= 2; dz++) {
+                if (Math.abs(dx) + Math.abs(dz) <= 2 && !(dx == 0 && dz == 0)) {
+                    setLeaf(level, top.offset(dx, 0, dz));
+                }
+            }
+        }
+        setLeaf(level, top.offset(2, -1, 0));
+        setLeaf(level, top.offset(-2, -1, 0));
+        setLeaf(level, top.offset(0, -1, 2));
+        setLeaf(level, top.offset(0, -1, -2));
+    }
+
+    private static void setLeaf(ServerWorld level, BlockPos pos) {
+        if (level.isEmptyBlock(pos)) {
+            level.setBlock(pos, ModBlocks.PALM_LEAVES.defaultBlockState(), 3);
+        }
+    }
+}

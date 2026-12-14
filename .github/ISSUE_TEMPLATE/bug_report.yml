@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a reproducible problem with RaftCraft.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      description: Which Minecraft version are you using?
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: RaftCraft version
+      description: Include the full mod version shown in the file name or mod list.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mod-loader
+    attributes:
+      label: Mod loader
+      options:
+        - Fabric
+        - Forge
+        - NeoForge
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other installed mods
+      description: List other mods and their versions, or state that you tested with RaftCraft only.
+      placeholder: |
+        - Fabric API 0.116.18+1.21.1
+        - Other mod 1.2.3
+    validations:
+      required: true
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead. Include steps to reproduce the issue.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: crash-log
+    attributes:
+      label: Crash log or latest.log link
+      description: Upload the log to mclo.gs or Pastebin and paste the link here.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: true

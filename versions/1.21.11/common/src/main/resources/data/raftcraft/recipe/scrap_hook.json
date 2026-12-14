@@ -1,0 +1,23 @@
+{
+    "key":  {
+                "R":  {
+                          "item":  "raftcraft:vine_rope"
+                      },
+                "P":  {
+                          "item":  "raftcraft:raft_plank"
+                      },
+                "N":  {
+                          "item":  "raftcraft:iron_nail"
+                      }
+            },
+    "pattern":  [
+                    " NN",
+                    " R ",
+                    "P  "
+                ],
+    "result":  {
+                   "id":  "raftcraft:scrap_hook",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

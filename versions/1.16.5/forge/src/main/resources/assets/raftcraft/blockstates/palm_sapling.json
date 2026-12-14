@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                              "model":  "raftcraft:block/palm_sapling"
+                          }
+                 }
+}

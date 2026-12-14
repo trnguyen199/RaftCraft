@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "raftcraft:item/signal_compass_05"
+                 },
+    "parent":  "minecraft:item/generated"
+}

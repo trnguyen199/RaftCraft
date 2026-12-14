@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                              "model":  "raftcraft:block/collection_net"
+                          }
+                 }
+}

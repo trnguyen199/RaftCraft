@@ -1,0 +1,125 @@
+package com.raftcraft.platform;
+
+import com.raftcraft.Constants;
+import com.raftcraft.client.ClientWorldState;
+import com.raftcraft.client.RaftCraftClientCommon;
+import com.raftcraft.network.RaftPayloads;
+import com.raftcraft.platform.services.IPlatformHelper;
+import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.inventory.MenuType;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.common.ForgeSpawnEggItem;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.loading.FMLLoader;
+import net.minecraftforge.network.ChannelBuilder;
+import net.minecraftforge.network.NetworkDirection;
+import net.minecraftforge.network.PacketDistributor;
+import net.minecraftforge.network.SimpleChannel;
+
+import java.util.function.BiFunction;
+import java.util.function.Supplier;
+
+public class ForgePlatformHelper implements IPlatformHelper {
+    public static final SimpleChannel CHANNEL = ChannelBuilder
+            .named(Constants.id("main"))
+            .networkProtocolVersion(1)
+            .simpleChannel();
+
+    private static boolean networkingInitialized = false;
+
+    public static synchronized void initNetworking() {
+        if (networkingInitialized) return;
+        networkingInitialized = true;
+
+        CHANNEL.messageBuilder(RaftPayloads.ThirstSyncPayload.class, 0, NetworkDirection.PLAY_TO_CLIENT)
+                .codec(RaftPayloads.ThirstSyncPayload.CODEC)
+                .consumerMainThread((payload, ctx) -> {
+                    ClientWorldState.setThirst(payload.thirst());
+                    ctx.setPacketHandled(true);
+                })
+                .add();
+
+        CHANNEL.messageBuilder(RaftPayloads.IslandTargetPayload.class, 1, NetworkDirection.PLAY_TO_CLIENT)
+                .codec(RaftPayloads.IslandTargetPayload.CODEC)
+                .consumerMainThread((payload, ctx) -> {
+                    ClientWorldState.setIslandTarget(payload.hasIsland(), payload.center(), payload.anchored());
+                    ctx.setPacketHandled(true);
+                })
+                .add();
+    }
+
+    @Override
+    public String getPlatformName() {
+        return "Forge";
+    }
+
+    @Override
+    public boolean isModLoaded(String modId) {
+        return ModList.get().isLoaded(modId);
+    }
+
+    @Override
+    public boolean isDevelopmentEnvironment() {
+        return !FMLLoader.isProduction();
+    }
+
+    @Override
+    public void sendThirstSync(ServerPlayer player, int thirst) {
+        CHANNEL.send(new RaftPayloads.ThirstSyncPayload(thirst), PacketDistributor.PLAYER.with(player));
+    }
+
+    @Override
+    public void sendIslandTarget(ServerPlayer player, boolean hasIsland, BlockPos center, boolean anchored) {
+        CHANNEL.send(new RaftPayloads.IslandTargetPayload(
+                hasIsland,
+                center == null ? BlockPos.ZERO : center,
+                anchored
+        ), PacketDistributor.PLAYER.with(player));
+    }
+
+    @Override
+    public Item createSpawnEgg(Supplier<? extends EntityType<? extends Mob>> entityType, int primaryColor, int secondaryColor, Item.Properties properties) {
+        return new ForgeSpawnEggItem(entityType, primaryColor, secondaryColor, properties);
+    }
+
+    @Override
+    public CreativeModeTab createCreativeTab(Component title, Supplier<ItemStack> icon, CreativeModeTab.DisplayItemsGenerator entries) {
+        return CreativeModeTab.builder()
+                .title(title)
+                .icon(icon)
+                .displayItems(entries)
+                .build();
+    }
+
+    @Override
+    @SuppressWarnings("ConstantConditions")
+    public <T extends BlockEntity> BlockEntityType<T> createBlockEntityType(BiFunction<BlockPos, BlockState, T> factory, Block... blocks) {
+        return BlockEntityType.Builder.of(factory::apply, blocks).build(null);
+    }
+
+    @Override
+    public <T extends AbstractContainerMenu> MenuType<T> createMenuType(BiFunction<Integer, Inventory, T> factory) {
+        return new MenuType<>(factory::apply, FeatureFlags.VANILLA_SET);
+    }
+
+    @Override
+    public void registerCompassAnglePredicate(Item item) {
+        ItemProperties.register(item, new ResourceLocation("angle"),
+                RaftCraftClientCommon::getSignalCompassAngle);
+    }
+}
