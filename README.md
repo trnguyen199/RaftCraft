@@ -24,6 +24,7 @@
 | Raft survival | Ocean threats | New places to explore |
 | --- | --- | --- |
 | ![Starting raft and thirst HUD](curseforge_gallery/01_starter_raft_and_thirst_hud.png) | ![Great white shark](curseforge_gallery/03_great_white_shark.png) | ![Tropical sand island](curseforge_gallery/06_tropical_sand_island.png) |
+| ![Water purifier and raft stations](curseforge_gallery/05_water_purifier_and_stations.png) | ![Grand pirate galleon](curseforge_gallery/08_grand_pirate_galleon.png) | ![Ancient sea rig boss](curseforge_gallery/10_ancient_sea_rig_boss.png) |
 
 More screenshots are available in [`curseforge_gallery/`](curseforge_gallery/).
 
