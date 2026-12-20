@@ -1,0 +1,30 @@
+{
+  "parent": "raftcraft:purify_water",
+  "display": {
+    "icon": {
+      "id": "raftcraft:signal_compass"
+    },
+    "title": {
+      "translate": "advancement.raftcraft.find_island.title"
+    },
+    "description": {
+      "translate": "advancement.raftcraft.find_island.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "raftcraft:signal_compass"
+          }
+        ]
+      }
+    }
+  }
+}

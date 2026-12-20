@@ -18,6 +18,7 @@ public final class ModItems {
     public static Item SCRAP_HOOK;
     public static Item WOODEN_SPEAR;
     public static Item IRON_SPEAR;
+    public static Item SHARK_TOOTH_SPEAR;
     public static Item SURVIVAL_GUIDE;
     public static Item SIGNAL_COMPASS;
     public static Item SEA_WATER_BOTTLE;
@@ -31,6 +32,7 @@ public final class ModItems {
     public static Item VINE_ROPE;
     public static Item BLUEPRINT_FRAGMENT;
     public static Item SHARK_TOOTH;
+    public static Item ABYSSAL_CORE;
 
     public static Item RAFT_PLANK;
     public static Item REINFORCED_RAFT_PLANK;
@@ -55,6 +57,7 @@ public final class ModItems {
         SCRAP_HOOK = reg(registrar, "scrap_hook", new ScrapHookItem(new Item.Properties().durability(256)));
         WOODEN_SPEAR = reg(registrar, "wooden_spear", new SpearItem(5.0f, -2.5f, 1.5, 3.0f, new Item.Properties().durability(96)));
         IRON_SPEAR = reg(registrar, "iron_spear", new SpearItem(7.5f, -2.3f, 2.0, 5.5f, new Item.Properties().durability(280)));
+        SHARK_TOOTH_SPEAR = reg(registrar, "shark_tooth_spear", new SpearItem(9.0f, -2.2f, 2.2, 7.0f, new Item.Properties().durability(420)));
 
         SURVIVAL_GUIDE = reg(registrar, "survival_guide", new SurvivalGuideItem(new Item.Properties().stacksTo(1)));
         SIGNAL_COMPASS = reg(registrar, "signal_compass", new SignalCompassItem(new Item.Properties().stacksTo(1)));
@@ -75,6 +78,7 @@ public final class ModItems {
         VINE_ROPE = reg(registrar, "vine_rope", new Item(new Item.Properties()));
         BLUEPRINT_FRAGMENT = reg(registrar, "blueprint_fragment", new Item(new Item.Properties()));
         SHARK_TOOTH = reg(registrar, "shark_tooth", new Item(new Item.Properties()));
+        ABYSSAL_CORE = reg(registrar, "abyssal_core", new Item(new Item.Properties().stacksTo(16)));
 
         RAFT_PLANK = regBlock(registrar, "raft_plank", ModBlocks.RAFT_PLANK);
         REINFORCED_RAFT_PLANK = regBlock(registrar, "reinforced_raft_plank", ModBlocks.REINFORCED_RAFT_PLANK);

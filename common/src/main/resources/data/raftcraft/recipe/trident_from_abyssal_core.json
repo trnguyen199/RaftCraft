@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TBT",
+    "SCS",
+    " R "
+  ],
+  "key": {
+    "T": {
+      "item": "raftcraft:shark_tooth"
+    },
+    "B": {
+      "item": "raftcraft:blueprint_fragment"
+    },
+    "S": {
+      "item": "raftcraft:shark_tooth_spear"
+    },
+    "C": {
+      "item": "raftcraft:abyssal_core"
+    },
+    "R": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1
+  }
+}

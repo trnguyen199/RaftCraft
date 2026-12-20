@@ -32,6 +32,7 @@ public final class SleepWorldShiftManager {
         // Multiplayer safety: ensure no survival player is currently submerged underwater when shifting
         for (ServerPlayer other : level.players()) {
             if (!other.isSpectator() && !other.isCreative() && other.isUnderWater()) {
+                player.sendSystemMessage(Component.translatable("message.raftcraft.sleep_blocked_underwater"));
                 return;
             }
         }

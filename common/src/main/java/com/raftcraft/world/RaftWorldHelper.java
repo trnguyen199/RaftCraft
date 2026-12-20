@@ -1,6 +1,7 @@
 package com.raftcraft.world;
 
 import com.raftcraft.Constants;
+import com.raftcraft.config.RaftCraftConfig;
 import com.raftcraft.entity.FloatingDebrisEntity;
 import com.raftcraft.entity.SharkEntity;
 import com.raftcraft.item.ScrapHookItem;
@@ -106,7 +107,8 @@ public final class RaftWorldHelper {
 
         boolean raftWorld = isRaftSurvivalWorld(level);
         RaftWorldState state = RaftWorldState.get(level);
-        int interval = (raftWorld && state.hasActiveSail()) ? 100 : (raftWorld ? 130 : 180);
+        int baseInterval = (raftWorld && state.hasActiveSail()) ? 100 : (raftWorld ? 130 : 180);
+        int interval = Math.max(20, Math.round(baseInterval * Math.max(0.25f, RaftCraftConfig.get().debrisSpawnIntervalMultiplier)));
 
         applyOceanCurrentToItems(level, raftWorld, state.hasActiveSail());
 

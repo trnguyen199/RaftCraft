@@ -1,5 +1,6 @@
 package com.raftcraft.thirst;
 
+import com.raftcraft.config.RaftCraftConfig;
 import com.raftcraft.network.RaftPayloads;
 import com.raftcraft.registry.ModEffects;
 import com.raftcraft.registry.ModItems;
@@ -154,6 +155,7 @@ public final class ThirstData {
             if (level.isDay() && !level.isRaining() && level.canSeeSky(player.blockPosition())) {
                 drain += 0.0025f;
             }
+            drain *= Math.max(0.1f, RaftCraftConfig.get().thirstDrainMultiplier);
 
             UUID uuid = player.getUUID();
             float ex = EXHAUSTION.getOrDefault(uuid, 0f) + drain;

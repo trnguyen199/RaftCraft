@@ -38,6 +38,7 @@ public class GrillBlockEntity extends BlockEntity implements ImplementedInventor
     private static final Map<Item, Item> COOKING_MAP = Map.ofEntries(
             Map.entry(Items.COD, Items.COOKED_COD),
             Map.entry(Items.SALMON, Items.COOKED_SALMON),
+            Map.entry(Items.TROPICAL_FISH, Items.COOKED_COD),
             Map.entry(ModItems.RAW_SHARK_MEAT, ModItems.COOKED_SHARK_MEAT),
             Map.entry(Items.POTATO, Items.BAKED_POTATO),
             Map.entry(Items.KELP, Items.DRIED_KELP),

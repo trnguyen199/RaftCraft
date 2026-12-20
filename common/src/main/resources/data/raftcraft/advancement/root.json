@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "raftcraft:scrap_hook"
+    },
+    "title": {
+      "translate": "advancement.raftcraft.root.title"
+    },
+    "description": {
+      "translate": "advancement.raftcraft.root.description"
+    },
+    "background": "minecraft:textures/block/oak_planks.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_hook": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "raftcraft:scrap_hook"
+          }
+        ]
+      }
+    }
+  }
+}

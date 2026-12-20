@@ -2,6 +2,7 @@ package com.raftcraft.client.hud;
 
 import com.raftcraft.Constants;
 import com.raftcraft.client.ClientWorldState;
+import com.raftcraft.config.RaftCraftConfig;
 import com.raftcraft.registry.ModEffects;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -25,8 +26,8 @@ public final class ThirstHudOverlay {
         int width = client.getWindow().getGuiScaledWidth();
         int height = client.getWindow().getGuiScaledHeight();
 
-        int right = width / 2 + 91;
-        int top = height - 49;
+        int right = width / 2 + 91 + RaftCraftConfig.get().thirstHudOffsetX;
+        int top = height - 49 + RaftCraftConfig.get().thirstHudOffsetY;
         if (player.getAirSupply() < player.getMaxAirSupply()) {
             top -= 10;
         }

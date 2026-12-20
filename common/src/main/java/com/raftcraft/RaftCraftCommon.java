@@ -2,6 +2,7 @@ package com.raftcraft;
 
 import com.mojang.brigadier.CommandDispatcher;
 import com.raftcraft.command.RaftCraftCommand;
+import com.raftcraft.config.RaftCraftConfig;
 import com.raftcraft.platform.Services;
 import com.raftcraft.thirst.ThirstData;
 import com.raftcraft.world.RaftWorldHelper;
@@ -23,6 +24,7 @@ public final class RaftCraftCommon {
     private RaftCraftCommon() {}
 
     public static void init() {
+        RaftCraftConfig.load();
         Constants.LOG.info("RaftCraft common initialized on {}", Services.PLATFORM.getPlatformName());
     }
 

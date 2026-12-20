@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  T",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "T": {
+      "item": "raftcraft:shark_tooth"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "raftcraft:iron_spear"
+    }
+  },
+  "result": {
+    "id": "raftcraft:shark_tooth_spear",
+    "count": 1
+  }
+}

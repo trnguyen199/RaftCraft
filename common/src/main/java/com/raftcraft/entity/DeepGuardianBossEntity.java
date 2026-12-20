@@ -125,6 +125,7 @@ public class DeepGuardianBossEntity extends Monster {
         this.spawnAtLocation(new ItemStack(ModItems.BLUEPRINT_FRAGMENT, 3 + this.random.nextInt(3)));
         this.spawnAtLocation(new ItemStack(ModItems.IRON_NAIL, 4 + this.random.nextInt(4)));
         this.spawnAtLocation(new ItemStack(ModItems.SHARK_TOOTH, 2));
+        this.spawnAtLocation(new ItemStack(ModItems.ABYSSAL_CORE, 1));
         this.spawnAtLocation(new ItemStack(Items.HEART_OF_THE_SEA, 1));
         if (this.random.nextFloat() < 0.4f) {
             this.spawnAtLocation(new ItemStack(Items.TRIDENT, 1));

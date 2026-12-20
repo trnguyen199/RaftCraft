@@ -1,0 +1,30 @@
+{
+  "parent": "raftcraft:shark_hunter",
+  "display": {
+    "icon": {
+      "id": "raftcraft:abyssal_core"
+    },
+    "title": {
+      "translate": "advancement.raftcraft.deep_guardian.title"
+    },
+    "description": {
+      "translate": "advancement.raftcraft.deep_guardian.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "raftcraft:abyssal_core"
+          }
+        ]
+      }
+    }
+  }
+}

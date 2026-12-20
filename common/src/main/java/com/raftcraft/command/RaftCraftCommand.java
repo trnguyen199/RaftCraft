@@ -33,6 +33,15 @@ public final class RaftCraftCommand {
                     ), false);
                     return 1;
                 }))
+                .then(Commands.literal("home").executes(ctx -> {
+                    ServerLevel level = ctx.getSource().getLevel();
+                    ServerPlayer player = ctx.getSource().getPlayerOrException();
+                    RaftWorldState state = RaftWorldState.get(level);
+                    var safe = RaftWorldHelper.findSafeRaftSpawn(level, state);
+                    player.teleportTo(level, safe.getX() + 0.5, safe.getY() + 0.1, safe.getZ() + 0.5, player.getYRot(), player.getXRot());
+                    player.sendSystemMessage(Component.translatable("message.raftcraft.teleported_home"));
+                    return 1;
+                }))
                 .then(Commands.literal("shift").requires(src -> src.hasPermission(2)).executes(ctx -> {
                     ServerLevel level = ctx.getSource().getLevel();
                     RaftWorldState state = RaftWorldState.get(level);
