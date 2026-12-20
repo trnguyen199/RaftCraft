@@ -1,15 +1,15 @@
 # RaftCraft 1.1.0
 
-## Tóm tắt thay đổi
-- **Vật phẩm & Công thức mới:**
-  - Thêm **Giáo Răng Cá Mập (`Shark Tooth Spear`)** chế tạo từ `Shark Tooth` + `Iron Spear` + `Iron Ingot`.
-  - Thêm **Lõi Biển Sâu (`Abyssal Core`)** rơi 100% từ `Deep Guardian Boss` và công thức chế tạo `Trident`.
-  - Hỗ trợ nướng `Tropical Fish` trên `Grill`.
-- **Cấu hình (`config/raftcraft.json`):**
-  - Thêm `RaftCraftConfig` tùy chỉnh tốc độ khát, tần suất rác trôi, cooldown/damage cá mập và tọa độ HUD thanh khát.
-- **Thành tựu (Advancements):**
-  - Thêm 5 thành tựu tiến trình: `root`, `purify_water`, `find_island`, `shark_hunter`, `deep_guardian`.
+## Changelog Summary
+- **New Gear & Recipes:**
+  - Added **Shark Tooth Spear** crafted from `Shark Tooth` + `Iron Spear` + `Iron Ingot`.
+  - Added **Abyssal Core** (100% drop from `Deep Guardian Boss`) and a `Trident` crafting recipe.
+  - Added `Tropical Fish` grilling support to the `Grill`.
+- **Configuration (`config/raftcraft.json`):**
+  - Added `RaftCraftConfig` to customize thirst drain multiplier, debris spawn interval multiplier, shark bite cooldown/damage, and thirst HUD X/Y offsets.
+- **Advancements:**
+  - Added 5 progression advancements: `root`, `purify_water`, `find_island`, `shark_hunter`, and `deep_guardian`.
 - **Multiplayer & QoL:**
-  - Thêm lệnh `/raftcraft home` đưa người chơi về bè an toàn.
-  - Thêm thông báo khi World Shift bị tạm hoãn do có người chơi đang ở dưới nước.
-  - Cập nhật bản dịch `en_us.json` và `vi_vn.json`.
+  - Added `/raftcraft home` command to return safely to the raft.
+  - Added an underwater warning message when Sleep World Shift is paused.
+  - Updated `en_us.json` and `vi_vn.json` translations.
